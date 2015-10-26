@@ -1,3 +1,6 @@
 This is a test
 
-![Arrow Example](https://github.com/horanm1/practice/blob/master/resources/us-gov-fda-drugs-regactiondate_doctype-doctype_description.png)
+![Parsing - You are here](https://github.com/horanm1/practice/blob/master/resources/parsing_youarehere.png)
+
+##### Side Panel
+![Side Panel](https://github.com/horanm1/practice/blob/master/resources/SidePanel.png)
