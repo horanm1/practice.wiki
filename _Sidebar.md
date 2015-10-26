@@ -1,4 +1,4 @@
-- [[Introduction|Introduction]]
+- [[Home|Home]]
 - [[Guides|User Guides]]
 - [[Checklists|Checklists]]
  * [Scoping](https://github.com/horanm1/git-practice/wiki/Checklists#scoping-checklist)
